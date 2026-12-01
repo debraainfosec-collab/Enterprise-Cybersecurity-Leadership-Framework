@@ -23,19 +23,20 @@ Drawing on more than 18 years of cybersecurity experience, the series connects t
 
 | Article | Title |
 |---|---|
-| 01 | Why Most Cybersecurity Programs Don't Reduce Enterprise Risk |
-| 02 | Asset Intelligence: The Most Undervalued Security Control |
-| 03 | Identity Governance: The Real Control Plane of Modern Security |
-| 04 | Vulnerability Intelligence: Moving Beyond Scanning |
-| 05 | Operational Security: Where Most Programs Break Down |
-| 05 Appendix | Application Owner and Server Security Responsibilities |
-| 06 | The Security Ownership Problem |
-| 07 | Security Metrics That Leaders Actually Need |
-| 08 | Turning Compliance Into Operational Security |
-| 09 | Why Security Tool Stacks Don't Create Security |
-| 10 | The Cybersecurity Leadership Gap |
-| 11 | AI and the Future of Vulnerability Intelligence |
-| 12 | The Future Security Operating Model |
+| 01 | [Why Most Cybersecurity Programs Don't Reduce Enterprise Risk](Article01_Why_Most_Cybersecurity_Programs_Dont_Reduce_Enterprise_Risk.pdf) |
+| 02 | [Asset Intelligence: The Most Undervalued Security Control](Article02_Asset_Intelligence_The_Most_Undervalued_Security_Control.pdf) |
+| 03 | [Identity Governance: The Real Control Plane of Modern Security](Article03_Identify_Goverance_The_Real_Control_Plane_of_Modern_Security.pdf) |
+| 04 | [Vulnerability Intelligence: Moving Beyond Scanning](Article04_Vulnerability_Intelligence_Moving_Beyond_Scanning.pdf) |
+| 05 | [Operational Security: Where Most Programs Break Down](Article05_Operational_Security_Where_Most_Programs_Break_Down.pdf) |
+| 05 Appendix | [Application Owner and Server Security Responsibilities](Article05a_Appnd_Application_Owner_Server_Security_Responsibilities.pdf) |
+| 06 | [The Security Ownership Problem](Article06_The_Security_Ownership_Problem.pdf) |
+| 07 | [Security Metrics That Leaders Actually Need](Article07_Security_Metrics_That_Leaders_Actually_Need.pdf) |
+| 08 | [Turning Compliance Into Operational Security](Article08_Turning_Compliance_Into_Operational_Security.pdf) |
+| 09 | [Why Security Tool Stacks Don't Create Security](Article09_Why_Security_Tool_Stacks_Dont_Create_Security.pdf) |
+| 10 | [The Cybersecurity Leadership Gap](Article10_The_Cybersecurity_Leadership_Gap.pdf) |
+| 11 | [AI and the Future of Vulnerability Intelligence](Article11_AI_and_the_future_of_Vulnerability_intellegence.pdf) |
+| 12 | [The Future Security Operating Model](Article12_The_Future_Security_Operating_Model.pdf) |
+
 
 ## Core Competencies
 
